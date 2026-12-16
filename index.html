@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Alfan</title>
+</head>
+<body class="min-h-screen bg-brand-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+
+  <nav class="bg-brand-700 text-white">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <span class="font-heading text-xl">Alfan</span>
+      <div class="flex gap-4">
+        <a href="#proyek" class="hover:underline">Proyek</a>
+        <a href="#kontak" class="hover:underline">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container mx-auto px-4 py-16 text-center">
+    <h1 class="font-heading text-3xl md:text-5xl text-brand-700 dark:text-brand-500 mb-4">Halo, saya Alfan</h1>
+    <p class="max-w-lg mx-auto leading-relaxed">
+      Mahasiswa Sistem Informasi Universitas Ahmad Dahlan yang sedang belajar pengembangan web.
+    </p>
+    <a href="https://github.com/2500016070"
+      class="inline-block mt-6 bg-brand-500 hover:bg-brand-700 text-white px-6 py-2 rounded transition duration-300 hover:scale-105">
+      Lihat GitHub
+    </a>
+  </header>
+
+  <section id="proyek" class="container mx-auto px-4 pb-16">
+    <h2 class="font-heading text-2xl mb-6 text-center">Proyek</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-lg shadow hover:shadow-lg">
+        <h3 class="font-bold text-lg group-hover:text-brand-500">To-Do List</h3>
+        <p class="text-sm mt-2">Aplikasi tugas dengan React dan filter status.</p>
+      </div>
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-lg shadow hover:shadow-lg">
+        <h3 class="font-bold text-lg group-hover:text-brand-500">Komponen React</h3>
+        <p class="text-sm mt-2">Latihan props, state, form, dan list dinamis.</p>
+      </div>
+      <div class="group bg-white dark:bg-gray-800 p-6 rounded-lg shadow hover:shadow-lg">
+        <h3 class="font-bold text-lg group-hover:text-brand-500">Latihan Tailwind</h3>
+        <p class="text-sm mt-2">Layout responsive dengan utility classes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak" class="max-w-lg mx-auto px-4 pb-16">
+    <h2 class="font-heading text-2xl mb-4 text-center">Kontak</h2>
+    <form class="flex flex-col gap-4">
+      <input type="text" placeholder="Nama"
+        class="bg-white text-gray-800 border border-gray-300 rounded px-4 py-2 outline-none focus:ring-2 focus:ring-brand-500">
+      <textarea rows="4" placeholder="Pesan"
+        class="bg-white text-gray-800 border border-gray-300 rounded px-4 py-2 outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+      <button type="button" class="bg-brand-500 hover:bg-brand-700 active:scale-95 text-white py-2 rounded">
+        Kirim
+      </button>
+    </form>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
