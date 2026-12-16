@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Ahmad Alfan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0d1530', light: '#1c2a55' },
+            gold: { DEFAULT: '#b8975a', light: '#d8b977' },
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-10 bg-white shadow">
+    <div class="max-w-6xl mx-auto px-4 flex flex-wrap items-center justify-between">
+      <a href="#home" class="py-4 text-2xl font-bold text-navy">Ahmad Alfan<span class="text-gold">.</span></a>
+
+      <button id="menu-btn" aria-label="Buka menu" aria-expanded="false"
+        class="md:hidden text-2xl text-navy px-2 rounded focus:ring-2 focus:ring-gold active:scale-95">
+        ☰
+      </button>
+
+      <ul id="menu" class="hidden w-full pb-4 space-y-3 md:flex md:w-auto md:pb-0 md:space-y-0 md:gap-8">
+        <li><a href="#home" class="block hover:text-gold focus:text-gold">Home</a></li>
+        <li><a href="#tentang" class="block hover:text-gold focus:text-gold">Tentang</a></li>
+        <li><a href="#proyek" class="block hover:text-gold focus:text-gold">Proyek</a></li>
+        <li><a href="#kontak" class="block hover:text-gold focus:text-gold">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="scroll-mt-16 bg-gradient-to-br from-navy via-navy-light to-gray-900 text-white text-center px-4 py-20 md:py-28">
+    <div class="w-32 h-32 mx-auto mb-6 flex items-center justify-center rounded-full border-4 border-gold bg-navy text-5xl font-bold text-gold-light">
+      AA
+    </div>
+    <h1 class="text-4xl md:text-6xl font-bold mb-3">Ahmad Alfan</h1>
+    <p class="text-gray-300 mb-2">NIM 2500016070 | Program Studi Sistem Informasi</p>
+    <p class="text-lg md:text-xl text-gold-light mb-8">Front-End Developer | UI Designer</p>
+
+    <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <a href="#proyek" class="bg-gold text-navy font-semibold px-6 py-3 rounded-lg transition hover:bg-gold-light focus:ring-4 focus:ring-gold/50 active:scale-95">
+        Lihat Proyek
+      </a>
+      <a href="#kontak" class="border border-gold text-gold-light px-6 py-3 rounded-lg transition hover:bg-gold hover:text-navy focus:ring-4 focus:ring-gold/50 active:scale-95">
+        Hubungi Saya
+      </a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="tentang" class="scroll-mt-16 max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-navy text-center mb-10">Tentang Saya</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      <div class="space-y-4 leading-relaxed">
+        <p>Halo, saya Ahmad Alfan (NIM 2500016070), mahasiswa Program Studi Sistem Informasi di Universitas Ahmad Dahlan, Yogyakarta.</p>
+        <p>Saya sedang mendalami pengembangan web, terutama membangun tampilan yang rapi dan responsif.</p>
+        <p>Lewat praktikum, saya berlatih membuat halaman web dengan HTML, Tailwind CSS, dan React.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-navy mb-4">Skills</h3>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-4 py-2 rounded-full bg-navy text-gold-light transition hover:scale-105">HTML</span>
+          <span class="px-4 py-2 rounded-full bg-navy text-gold-light transition hover:scale-105">CSS</span>
+          <span class="px-4 py-2 rounded-full bg-navy text-gold-light transition hover:scale-105">JavaScript</span>
+          <span class="px-4 py-2 rounded-full bg-navy text-gold-light transition hover:scale-105">Tailwind CSS</span>
+          <span class="px-4 py-2 rounded-full bg-navy text-gold-light transition hover:scale-105">React</span>
+          <span class="px-4 py-2 rounded-full bg-navy text-gold-light transition hover:scale-105">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="proyek" class="scroll-mt-16 bg-gray-100 px-4 py-16">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-navy text-center mb-10">Proyek</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <article class="flex flex-col bg-white rounded-xl overflow-hidden shadow transition hover:-translate-y-1 hover:shadow-xl">
+          <div class="h-40 flex items-center justify-center bg-gray-200 text-gray-400">Gambar Proyek</div>
+          <div class="flex flex-col flex-1 p-5">
+            <h3 class="text-lg font-bold text-navy mb-2">To-Do List React</h3>
+            <p class="text-sm mb-4 flex-1">Aplikasi pencatat tugas dengan checkbox, hapus, dan filter.</p>
+            <a href="https://github.com/2500016070/P11-Tekweb-To-Do-List-dengan-React" class="self-start bg-navy text-white px-4 py-2 rounded hover:bg-navy-light focus:ring-4 focus:ring-gold/50 active:scale-95">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col bg-white rounded-xl overflow-hidden shadow transition hover:-translate-y-1 hover:shadow-xl">
+          <div class="h-40 flex items-center justify-center bg-gray-200 text-gray-400">Gambar Proyek</div>
+          <div class="flex flex-col flex-1 p-5">
+            <h3 class="text-lg font-bold text-navy mb-2">Latihan Tailwind CSS</h3>
+            <p class="text-sm mb-4 flex-1">Eksplorasi utility classes, layout responsif, dan state variants.</p>
+            <a href="https://github.com/2500016070/P9-Tekweb-Tailwind" class="self-start bg-navy text-white px-4 py-2 rounded hover:bg-navy-light focus:ring-4 focus:ring-gold/50 active:scale-95">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col bg-white rounded-xl overflow-hidden shadow transition hover:-translate-y-1 hover:shadow-xl">
+          <div class="h-40 flex items-center justify-center bg-gray-200 text-gray-400">Gambar Proyek</div>
+          <div class="flex flex-col flex-1 p-5">
+            <h3 class="text-lg font-bold text-navy mb-2">Praktikum HTML</h3>
+            <p class="text-sm mb-4 flex-1">Latihan membangun halaman web dari tugas praktikum.</p>
+            <a href="https://github.com/2500016070/Pertemuan-6_Tugas-Praktikum-4" class="self-start bg-navy text-white px-4 py-2 rounded hover:bg-navy-light focus:ring-4 focus:ring-gold/50 active:scale-95">Lihat Detail</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="kontak" class="bg-navy text-gray-300 px-4 py-12">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+      <div>
+        <h3 class="text-gold-light font-bold mb-3">Kontak</h3>
+        <p class="break-all">2500016070@webmail.uad.ac.id</p>
+        <p>Yogyakarta, Indonesia</p>
+      </div>
+      <div>
+        <h3 class="text-gold-light font-bold mb-3">Navigasi</h3>
+        <ul class="space-y-1">
+          <li><a href="#home" class="hover:text-gold">Home</a></li>
+          <li><a href="#tentang" class="hover:text-gold">Tentang</a></li>
+          <li><a href="#proyek" class="hover:text-gold">Proyek</a></li>
+          <li><a href="#kontak" class="hover:text-gold">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-gold-light font-bold mb-3">Media Sosial</h3>
+        <div class="flex justify-center md:justify-start gap-3">
+          <a href="https://github.com/2500016070" class="w-10 h-10 flex items-center justify-center rounded-full border border-gold hover:bg-gold hover:text-navy">GH</a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-gold hover:bg-gold hover:text-navy">IG</a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-gold hover:bg-gold hover:text-navy">IN</a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-sm mt-10">© 2026 Ahmad Alfan | 2500016070 | Sistem Informasi</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    btn.addEventListener('click', () => {
+      const tertutup = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', !tertutup);
+    });
+
+    // Tutup menu setelah link diklik (mobile)
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+</body>
+</html>
